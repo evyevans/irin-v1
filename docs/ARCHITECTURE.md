@@ -1,7 +1,7 @@
 # Architecture
 
 ```text
-Operator / Grok Bot research
+Operator / Gemini & Antigravity research
           |
   local JSON snapshot
           |

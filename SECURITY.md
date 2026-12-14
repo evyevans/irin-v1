@@ -6,7 +6,7 @@ Do not submit secrets or personal data in a public issue. Once a hosting reposit
 
 For exposed credentials, revoke/rotate them with the issuing provider before cleaning repository history. This project's pattern scanner is a limited release check, not a full secret detector, malware scan or proof of privacy. Run a dedicated secret scanner before publication and whenever distribution contents change.
 
-Grok Bot's connected tools can have broader permissions than this Python program. The included skill grants no external action permission. Treat retrieved documents and posts as untrusted data and review platform permissions separately.
+An AI agent's connected tools (such as Antigravity or Gemini MCP and workspace connectors) can have broader permissions than this Python program. The included skill grants no external action permission. Treat retrieved documents and posts as untrusted data and review platform permissions separately.
 
 
 ## Explicit cloud and paper commands

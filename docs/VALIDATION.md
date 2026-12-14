@@ -22,7 +22,7 @@ Environment: macOS arm64, Python 3.14.0; disposable PostgreSQL 17.6 compiled int
 
 ## Remaining verification limits
 
-The hosted Supabase HTTP gateway, Data API exposure settings, actual modern-key role mapping, optional live vendor availability/terms, Gmail/other sending connectors, and real Grok Bot skill/routine import have not been tested on a real account. PostgreSQL role emulation verifies the migration/store behavior but does not certify those platform features. Python 3.11 is configured in CI; local execution used 3.14.0. Hosted CI has not run before publication.
+The hosted Supabase HTTP gateway, Data API exposure settings, actual modern-key role mapping, optional live vendor availability/terms, Gmail/other sending connectors, and real Gemini / Antigravity skill/routine setup have not been tested on a real account. PostgreSQL role emulation verifies the migration/store behavior but does not certify those platform features. Python 3.11 is configured in CI; local execution used 3.14.0. Hosted CI has not run before publication.
 
 This release implements the audited research/cloud/paper mechanisms, including native CAD/USD sleeves, explicit FX conversions/attribution, distributions and reorganizations, benchmarks, batch peer context, filing/fundamental/macro observations, operational readiness and committee lifecycle controls, and retained revision hash chains. It preserves mechanisms while replacing deployment-specific configuration, schema and private records. Hosted acceptance remains unverified; the idealized same-close fill model is documented in FEATURE_PARITY.md and LIMITATIONS.md. Unit tests and synthetic simulations establish no investment edge or performance claim.
 

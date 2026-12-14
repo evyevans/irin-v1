@@ -11,7 +11,7 @@ The original private folder remains outside the release.
 
 | Capability | Public implementation | Verification / limit |
 |---|---|---|
-| Grok Bot profile, skill, bootstrap | Generic user-owned role, source contracts and setup | Source pack provided; real platform acceptance not performed |
+| Gemini / Antigravity profile, skill, bootstrap | Generic user-owned role, source contracts and setup | Source pack provided; real platform acceptance not performed |
 | Cloud database | Fresh private PostgreSQL store plus service-only Supabase invoker RPCs | Fresh PostgreSQL migration/privilege tests; hosted gateway not tested |
 | Credentials/project identity | Required per-install environment settings, no default project | Validated project format, fixed HTTPS origin, redirect refusal |
 | Persistent portfolio | USD-base equity, native USD/CAD cash, long-only positions, pending entries, events, daily valuations | Local and real PostgreSQL full-state roundtrip tested |
@@ -52,8 +52,8 @@ against each installation's chosen policy rather than assuming historical
 settings were imported.
 
 Source tests, synthetic simulations and a disposable PostgreSQL installation
-provide evidence for implemented behavior. They do not establish hosted Grok
-Bot routine import, live Supabase Data API/credential mapping, vendor access,
+provide evidence for implemented behavior. They do not establish hosted Gemini
+or Antigravity routine setup, live Supabase Data API/credential mapping, vendor access,
 actual connector delivery or acceptance on a real account. Those deployment
 checks remain installation-specific; they are not missing algorithmic
 implementations, independent source verification or investment-performance

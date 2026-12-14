@@ -1,6 +1,6 @@
 # Optional weekly evidence review
 
-Disabled unless the operator deliberately creates it in Grok Bot after a successful one-time run. Suggested cadence: Monday 08:00 in the operator's chosen timezone. Do not assume a timezone or create it on install.
+Disabled unless the operator deliberately creates it in Antigravity Schedules or Gemini Tasks after a successful one-time run. Suggested cadence: Monday 08:00 in the operator's chosen timezone. Do not assume a timezone or create it on install.
 
 Saved prompt:
 

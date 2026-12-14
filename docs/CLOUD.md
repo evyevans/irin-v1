@@ -26,7 +26,7 @@ Runs advance one exchange session at a time. For missed days, replay each day's 
 
 ## Install on a NEW Supabase project
 
-1. Create a new empty project in your own account. Pick its region/plan and review costs. Keep its credentials in your server or Grok Bot secret store. This package never provisions a paid project automatically.
+1. Create a new empty project in your own account. Pick its region/plan and review costs. Keep its credentials in your server, Google Cloud Secret Manager, or platform secret store. This package never provisions a paid project automatically.
 2. Read and apply `database/001_cloud_store.sql`, then `database/002_audit_chain.sql`, once, using the SQL editor or your migration workflow. It creates a new `atlas_private` schema and service-only public RPC functions. It fails if that schema already exists, avoiding accidental overwrites. Do not apply it to an existing private deployment.
 3. Verify the store and audit RPCs are exposed in your project's Data API settings as needed. Supabase's exposure defaults change; SQL execute grants and API exposure are separate controls. Do not expose the private tables or grant `anon`/`authenticated` access to make an error disappear.
 4. Set the environment variables named in `.env.example` privately. The program does not auto-load `.env`; configure the process environment or your platform secret store. There is no default project or fallback URL. Never paste keys into the chat or repository.
@@ -53,7 +53,7 @@ For real paper runs, each snapshot must include either USD with an allowed US ex
 
 Generate a preview using `paper ... report --week <Monday>`. It writes report.html, report.txt, report.json and send_manifest.json. Weekly return is unavailable unless both valuation boundaries and a completed trading week exist. The report shows simulated balances, positions, events, realized PnL and mode; it has no recipient, private signature or investor endorsement.
 
-Dispatch is disabled initially. To deliberately opt in, configure the sending account and recipient in the owning Grok Bot's private routine, review the report, then use `paper ... dispatch-enable`. `dispatch-hold` stops new delivery reservations. A report manifest alone is not authorization to send.
+Dispatch is disabled initially. To deliberately opt in, configure the sending account and recipient in the owning Antigravity Schedule or Gemini Task routine, review the report, then use `paper ... dispatch-enable`. `dispatch-hold` stops new delivery reservations. A report manifest alone is not authorization to send.
 
 Before sending, the routine must atomically reserve the period with `paper ... reserve-send --week <Monday> --sha256 <HTML-digest>`. If it succeeds, send exactly those reviewed bytes through the specifically authorized connector. Then use `paper ... ack-send --week <Monday> --message-id <provider-id>` to record success privately. A reservation blocks duplicate sends even if a network timeout makes the outcome unknown. Never automatically clear a reservation or resend: reconcile the provider's sent state manually. The program itself has no email-sending adapter.
 
@@ -67,7 +67,7 @@ PG_BIN=/path/to/postgres/bin bash tools/test_postgres.sh
 
 The script creates a random temporary cluster, opens only a temporary Unix socket, initializes fake provider roles, applies the real migration, checks API/table access boundaries and malformed writes, races concurrent writers, runs a full synthetic portfolio round trip, then stops and deletes only its own temporary cluster. No existing database or provider project is touched. On macOS an environment sandbox may require approval for PostgreSQL shared memory.
 
-Verified locally with PostgreSQL 17.6 compiled from checksum-verified official source, using a temporary installation. This verifies actual PostgreSQL behavior, not Supabase's hosted gateway, project settings, HTTP JWT mapping or Grok Bot's connectors. Those final deployment checks remain installation-specific and must be recorded honestly.
+Verified locally with PostgreSQL 17.6 compiled from checksum-verified official source, using a temporary installation. This verifies actual PostgreSQL behavior, not Supabase's hosted gateway, project settings, HTTP JWT mapping or agent connectors. Those final deployment checks remain installation-specific and must be recorded honestly.
 
 Primary platform references: [API keys](https://supabase.com/docs/guides/getting-started/api-keys), [database functions and privileges](https://supabase.com/docs/guides/database/functions), and [Data API exposure changelog](https://supabase.com/changelog?tags=data+apis). Recheck provider settings during each new install.
 

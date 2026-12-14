@@ -1,4 +1,4 @@
-![IRIN banner: AI infrastructure, minerals, power, and Grok Bot](assets/irin-banner.jpg)
+![IRIN banner: AI infrastructure, minerals, power, and Gemini](assets/irin-banner.jpg)
 
 # IRIN
 
@@ -16,7 +16,7 @@ Start with the offline demo: it needs **Python 3.11 or newer** and no account, A
 - **Apply consistent checks.** Review valuation, liquidity, balance-sheet risks, trends, portfolio constraints, and the source and timing of observations.
 - **Compare a prepared watchlist.** Produce a ranked leaderboard and inspect score components, prior-rank changes, and simple scores for headlines you supply.
 - **Practice with a simulated portfolio.** Track hypothetical signals, positions, fills, costs, FX, dividends, corporate actions, and benchmarks using explicitly supplied inputs.
-- **Work with an AI agent.** Give Grok Bot the included profile, skill, and bootstrap instructions so it can help gather and structure evidence and run the local tools.
+- **Work with an AI agent.** Give Gemini or Antigravity the included profile, skill, and bootstrap instructions so it can help gather and structure evidence and run the local tools.
 - **Keep results inspectable.** Generate local HTML and JSON reports, with explicit blockers and input hashes. Use local SQLite for a persistent paper ledger, or configure your own Supabase project.
 
 IRIN is for independent investors, researchers, analysts, developers, and AI-agent builders who want a structured research workflow. It is also useful to people learning how a research thesis and a simulated portfolio fit together. You remain responsible for verifying data, interpreting results, and making decisions.
@@ -71,12 +71,12 @@ The first scenario passes the checks; the others show missing evidence and stale
 |---|---|
 | Learn the research checks | Open the demo report and read the [input contract](docs/INPUTS.md). |
 | Try a paper portfolio | Run `python3 -m atlas paper-demo`; see [paper and cloud setup](docs/CLOUD.md). |
-| Use Grok Bot | Follow [SETUP.md](SETUP.md) and use the prompt below. |
+| Use Gemini or Antigravity | Follow [SETUP.md](SETUP.md) and use the prompt below. |
 | Research your own company | Prepare a sourced snapshot as described in [INPUTS.md](docs/INPUTS.md). |
 | Compare several companies | Prepare a manifest and snapshots using [BATCH.md](docs/BATCH.md). |
 | Configure cloud storage | Set up a new installation-owned project using [CLOUD.md](docs/CLOUD.md). |
 
-## Set up an AI agent or Grok Bot
+## Set up Gemini or Antigravity
 
 1. Put the complete downloaded folder on the computer or workspace the agent can access. Confirm that Python 3.11+ is available there.
 2. Give the agent access to [SETUP.md](SETUP.md), [agent/PROFILE.md](agent/PROFILE.md), and [skills/irin/SKILL.md](skills/irin/SKILL.md). Follow the setup guide for the current skill workflow.
@@ -106,7 +106,7 @@ routines, publish anything, or change a cloud database as part of this setup.
 Show me the next steps and any limitations before proceeding further.
 ```
 
-This is a community workflow designed for Grok Bot; it is not an official xAI product. The local demos have been exercised, but importing the skill and running the full workflow in a fresh Grok Bot instance has **not** been verified end to end. Access to Grok Bot, connected sources, and optional services may have separate requirements or costs. See [the setup guide](SETUP.md) and [official skills and routines documentation](https://docs.x.ai/grok-bot/skills-routines-and-automations).
+This is an independent open-source workflow designed for Gemini and Antigravity; it is not an official Google product. The local demos have been exercised, but running the full workflow in a fresh agent workspace has **not** been verified end to end. Access to Gemini, Antigravity, connected sources, and optional services may have separate requirements or costs. See [the setup guide](SETUP.md).
 
 ## Practical use cases
 
@@ -148,7 +148,7 @@ The offline demos require no environment variables. The optional features below 
 | `ATLAS_SUPABASE_PROJECT_REF` | Optional Supabase paper store | The project identifier for your own new installation. |
 | `ATLAS_SUPABASE_SECRET_KEY` | Optional Supabase paper store | A server-side secret key or supported legacy service-role credential for that installation. |
 
-Configure cloud variables in your process environment or platform secret store. Never commit credentials, private snapshots, or portfolio reports. The cloud store is designed for one trusted operator per installation; it is not a multi-tenant hosted application. Follow [CLOUD.md](docs/CLOUD.md) for migrations, permissions, costs, and setup steps. The hosted Supabase gateway and real Grok Bot import have not been validated for this release.
+Configure cloud variables in your process environment or platform secret store. Never commit credentials, private snapshots, or portfolio reports. The cloud store is designed for one trusted operator per installation; it is not a multi-tenant hosted application. Follow [CLOUD.md](docs/CLOUD.md) for migrations, permissions, costs, and setup steps. The hosted Supabase gateway and real Gemini / Antigravity workspace setup have not been validated for this release.
 
 ## Common questions and troubleshooting
 
@@ -166,14 +166,14 @@ Configure cloud variables in your process environment or platform secret store. 
 | `atlas/` | Research, ranking, paper ledger, accounting, reports, and command-line workflows |
 | `engine/` | Equity indicators, research rules, sizing and exit helpers |
 | `examples/` | Synthetic examples and input shapes |
-| `agent/`, `skills/`, `ops/routines/` | Agent profile, Grok Bot skills, and optional routine templates |
+| `agent/`, `skills/`, `ops/routines/` | Agent profile, Gemini / Antigravity skills, and optional routine templates |
 | `database/` | Migrations for an installation-owned cloud store |
 | `docs/` | Input contracts, architecture, accounting, operations, limits, and validation |
 | `tests/`, `tools/` | Automated checks, release scan, and disposable PostgreSQL verification |
 
 ## Status and next steps
 
-The repository includes local research demos, batch ranking, a persistent simulated portfolio, and cloud-store code. The [feature map](docs/FEATURE_PARITY.md) describes what is implemented and what remains dependent on operator inputs. Priority validation work includes recording a fresh Grok Bot skill import and a hosted Supabase end-to-end run, and improving setup documentation based on real user feedback. These are areas to verify, not claims of completed platform certification.
+The repository includes local research demos, batch ranking, a persistent simulated portfolio, and cloud-store code. The [feature map](docs/FEATURE_PARITY.md) describes what is implemented and what remains dependent on operator inputs. Priority validation work includes recording a fresh Gemini / Antigravity workspace setup and a hosted Supabase end-to-end run, and improving setup documentation based on real user feedback. These are areas to verify, not claims of completed platform certification.
 
 IRIN does not claim validated investment performance, an audited win rate, or benchmark outperformance. Its paper fill model includes simplifying assumptions; results are not an executable backtest. The investing lenses are project-authored heuristics and do not imply endorsement by the people whose published ideas inspired them. See [LIMITATIONS.md](docs/LIMITATIONS.md) and [VALIDATION.md](docs/VALIDATION.md).
 

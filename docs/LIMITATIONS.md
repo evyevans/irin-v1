@@ -21,7 +21,7 @@ No historical performance statistics are published. Backtest/forward evaluation,
 
 ## Platform and maintenance
 
-The profile/skill/routine pack follows published Grok Bot concepts. A real-account acceptance run has not been performed for this release. Platform versions, permissions, source availability and source licensing can change. Grok Bot is a third-party product with separate access conditions; the free offline demo does not make that platform free.
+The profile/skill/routine pack follows published Gemini and Antigravity workflow concepts. A real-account acceptance run has not been performed for this release. Platform versions, permissions, source availability and source licensing can change. Gemini and Antigravity are third-party Google products with separate access conditions; the free offline demo does not make those platforms free.
 
 ## Persistent edition additions
 
@@ -37,4 +37,4 @@ Operator-configured benchmarks use exact matching dates, source availability, de
 
 Optional observation refresh cannot prove exhaustive distribution/action coverage. Limits concern new entries; market drift may increase weights. Halts stop new entries, while protective exits continue.
 
-The cloud service role is a trusted worker/admin, not an untrusted end-user token. Database atomicity does not prove financial correctness; it persists the reviewed worker's validated state. API keys must remain server-side. PostgreSQL migration tests emulate Supabase roles but do not test the hosted PostgREST gateway or platform settings. A real Grok Bot/Supabase install remains unverified.
+The cloud service role is a trusted worker/admin, not an untrusted end-user token. Database atomicity does not prove financial correctness; it persists the reviewed worker's validated state. API keys must remain server-side. PostgreSQL migration tests emulate Supabase roles but do not test the hosted PostgREST gateway or platform settings. A real Gemini / Antigravity + Supabase install remains unverified.
